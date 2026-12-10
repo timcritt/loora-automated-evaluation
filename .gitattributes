@@ -1,0 +1,15 @@
+# Default text handling
+* text=auto
+
+# Preserve archived data byte-for-byte
+results/original/*.csv -text
+results/SHA256SUMS.csv -text
+
+# Windows PowerShell scripts
+*.ps1 text eol=crlf
+
+# Python scripts
+*.py text eol=lf
+
+# Documentation
+*.md text eol=lf

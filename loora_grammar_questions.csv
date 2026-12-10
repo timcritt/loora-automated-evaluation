@@ -1,0 +1,101 @@
+id,learner_question,gold_correction,error_types,source_file
+1,How much are the costs and how often will we have the course?,How much are the costs and how often will we have the lessons?,R:NOUN,data\wi-locness\m2\B.train.gold.bea19.m2
+2,"But, why it will disappear?","But, why will it disappear?",R:WO,data\wi-locness\m2\A.train.gold.bea19.m2
+3,It's better use public transport or private transport?,Is it better to use public transport or private transport?,R:OTHER; M:VERB:FORM,data\wi-locness\m2\A.train.gold.bea19.m2
+4,But everyone think in that way?,But does everyone think in that way?,M:VERB:TENSE,data\wi-locness\m2\B.train.gold.bea19.m2
+5,#NAME?,#NAME?,R:VERB,data\wi-locness\m2\ABC.train.gold.bea19.m2
+6,Was she at the school with us?,Was she at school with us?,U:DET,data\wi-locness\m2\ABC.train.gold.bea19.m2
+7,Why we make mistakes?,Why do we make mistakes?,M:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+8,What is the obstacle that stopped these green infrastructures from providing the ecosystem service of mitigating and eliminating urban flood?,What is the obstacle that stopped these green infrastructures from providing the ecosystem service of mitigating and eliminating urban flooding?,R:NOUN:NUM,data\wi-locness\m2\A.train.gold.bea19.m2
+9,But are driverless cars as safe as old fashion cars?,But are driverless cars as safe as old - fashioned cars?,R:OTHER,data\wi-locness\m2\B.train.gold.bea19.m2
+10,Would you like to improve this course with me?,Would you like to do this course with me?,R:VERB,data\wi-locness\m2\A.train.gold.bea19.m2
+11,The next question was:'Does it make society materialistic and competitive?,The next question was: ' Does it make society materialistic and competitive? ',R:ORTH; M:PUNCT,data\wi-locness\m2\B.train.gold.bea19.m2
+12,Have you ever watch a game that involves people running around a field and scoring goals by kicking a ball?,Have you ever watched a game that involves people running around a field and scoring goals by kicking a ball?,R:VERB:FORM,data\wi-locness\m2\C.train.gold.bea19.m2
+13,What if they changed into some monster they can not suppress?,What if they change into some monster they can not suppress?,R:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+14,Was she at the school with us?,Was she at school with us?,U:DET,data\wi-locness\m2\A.train.gold.bea19.m2
+15,Is the car faster then public transport?,Is the car faster than public transport?,R:OTHER,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+16,What about lookig for colleges which offer Wi - fi Internet connection and a proper meal at lunch?,What about looking for colleges which offer Wi - fi Internet connection and a proper meal at lunch?,R:SPELL,data\wi-locness\m2\ABC.train.gold.bea19.m2
+17,Are you thinking that emotional eating is your bad habits?,Are you thinking that emotional eating is your bad habit?,R:NOUN:NUM,data\wi-locness\m2\A.train.gold.bea19.m2
+18,"Every day people thinking about fresh food, fast food, sweet food and many different types of food, why?","Every day people think about fresh food, fast food, sweet food and many different types of food. Why?",R:VERB:FORM; R:PUNCT,data\wi-locness\m2\A.train.gold.bea19.m2
+19,Relationship can be very different?,Relationships can be very different.,R:NOUN:NUM; R:PUNCT,data\wi-locness\m2\A.train.gold.bea19.m2
+20,Do you prefer to watch films at home or go to the cinema?,Do you prefer watching films at home or going to the cinema?,R:VERB:FORM; R:VERB:FORM,data\wi-locness\m2\ABC.train.gold.bea19.m2
+21,Have you ever spent the holiday combine fun and knowledge?,Have you ever spent the holidays combining fun and knowledge?,R:NOUN:NUM; R:VERB:FORM,data\wi-locness\m2\ABC.train.gold.bea19.m2
+22,The influence of the grown - ups: great or not so?,The influence of grown - ups: great or not so great?,U:DET; M:ADJ,data\wi-locness\m2\ABC.train.gold.bea19.m2
+23,How does the author create a word of horror to his readers?,How does the author create a world of horror for his readers?,R:NOUN; R:PREP,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+24,But actually does it has a future?,But does it actually have a future?,R:WO; R:VERB:SVA,data\wi-locness\m2\A.train.gold.bea19.m2
+25,You will be interesting in this job?,Would you be interested in this job?,R:OTHER; R:ADJ:FORM,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+26,Do your family is happy that you come back?,Is your family happy that you came back?,R:OTHER; R:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+27,"What do you do to relax, beside watching TV?","What do you do to relax, besides watching TV?",R:PREP,data\wi-locness\m2\B.train.gold.bea19.m2
+28,"If you ask me, who is the person who I admire the most?","If you ask me, who the person is who I admire the most,",R:WO; R:PUNCT,data\wi-locness\m2\B.train.gold.bea19.m2
+29,What's a description of a famous person?,What's the description of a famous person?,R:DET,data\wi-locness\m2\B.train.gold.bea19.m2
+30,"Built by using the most modern technology, full of the latest inventions which man can create?","Built using the most modern technology, full of the latest inventions which man can create?",U:PREP,data\wi-locness\m2\C.train.gold.bea19.m2
+31,What if you're alone and no one can understand you (and you have no money and insurance to visit psychologist)?,What if you're alone and no one can understand you (and you have no money and insurance to visit a psychologist)?,M:DET,data\wi-locness\m2\ABC.train.gold.bea19.m2
+32,"When I will stay with you I would like to go to a Spanish restaurant, Will you?",When I stay with you I would like to go to a Spanish restaurant.,U:VERB:TENSE; R:OTHER,data\wi-locness\m2\ABC.train.gold.bea19.m2
+33,How will be our life in the future?,What will our life be like in the future?,R:OTHER; R:OTHER,data\wi-locness\m2\ABC.train.gold.bea19.m2
+34,Have you ever think about playing football?,Have you ever thought about playing football?,R:VERB:FORM,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+35,"If you have any specially eating customs, will you tell me?","If you have any special eating customs, will you tell me?",R:MORPH,data\wi-locness\m2\ABC.train.gold.bea19.m2
+36,Does this all mean that the years of public transportation come to an end?,Does this all mean that the years of public transportation are coming to an end?,R:VERB:TENSE,data\wi-locness\m2\C.dev.gold.bea19.m2
+37,Here there is one: do television offer highly likely opportunities for the audience in an educational way?,Here there is one: does television offer highly likely opportunities for the audience in an educational way?,R:VERB:SVA; UNK,data\wi-locness\m2\A.dev.gold.bea19.m2
+38,How will be our life in the future?,What will our life be like in the future?,R:OTHER; R:OTHER,data\wi-locness\m2\B.train.gold.bea19.m2
+39,"Do remind me again, thou, if you see that I'm forgetting, okay?","Do remind me again, though, if you see that I'm forgetting, okay?",R:OTHER,data\wi-locness\m2\C.dev.gold.bea19.m2
+40,Have you ever heard about hockey?,Have you ever heard of hockey?,R:PREP,data\wi-locness\m2\A.train.gold.bea19.m2
+41,Is it the best for the pollution and environment?,Is it best for the pollution and the environment?,U:DET; M:DET,data\wi-locness\m2\B.train.gold.bea19.m2
+42,Do we know what does it mean to be a friend?,Do we know what it means to be a friend?,U:VERB:TENSE; R:VERB:SVA,data\wi-locness\m2\C.train.gold.bea19.m2
+43,You would like to become a basketball player too?,Would you like to become a basketball player too?,R:WO,data\wi-locness\m2\ABC.train.gold.bea19.m2
+44,But we have to ask ourselves why would we connect every device in our house to World Wide Web?,"But we have to ask ourselves, why would we connect every device in our house to the World Wide Web?",M:PUNCT; M:DET,data\wi-locness\m2\C.train.gold.bea19.m2
+45,"Btu, What about sharing a ride?","But, what about sharing a ride?",R:OTHER; R:ORTH,data\wi-locness\m2\A.train.gold.bea19.m2
+46,What did you do yestreday?,What did you do yesterday?,R:SPELL,data\wi-locness\m2\ABC.train.gold.bea19.m2
+47,Will it modify our society?,Will it change our society?,R:VERB,data\wi-locness\m2\B.train.gold.bea19.m2
+48,Are you nervous when you have to speak on public?,Are you nervous when you have to speak in public?,R:PREP,data\wi-locness\m2\ABC.train.gold.bea19.m2
+49,Are things getting better today?,Are things better today?,U:VERB,data\wi-locness\m2\C.train.gold.bea19.m2
+50,Do you get along with your superior?,Do you get along with your boss?,R:OTHER,data\wi-locness\m2\C.train.gold.bea19.m2
+51,"At a glance it seems very original and particular, isn't it?","At a glance it seems very original and special, doesn't it?",R:ADJ; R:VERB,data\wi-locness\m2\ABC.train.gold.bea19.m2
+52,Who try to make us happy?,Who tries to make us happy?,R:VERB:SVA,data\wi-locness\m2\A.train.gold.bea19.m2
+53,Have you ever been worried when you don't have enough time to study in the day?,Have you ever been worried that you don't have enough time to study in the day?,R:OTHER,data\wi-locness\m2\ABC.train.gold.bea19.m2
+54,"But which one, public transport or our own car we will be choosing more often in future?","But which one, public transport or our own car will we be choosing more often in future?",R:WO,data\wi-locness\m2\ABC.train.gold.bea19.m2
+55,"About the pictures from Ramla, could you wait a bit more time?","About the pictures from Ramla, could you wait a bit longer?",R:OTHER,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+56,I miss you so much. how are your baby?,I miss you so much. How is your baby?,R:ORTH; R:VERB:SVA,data\wi-locness\m2\ABC.train.gold.bea19.m2
+57,Do you know new recet for cooking chicken?,Do you know a new recipe for cooking chicken?,M:DET; R:SPELL,data\wi-locness\m2\A.train.gold.bea19.m2
+58,What if you're alone and no one can understand you (and you have no money and insurance to visit psychologist)?,What if you're alone and no one can understand you (and you have no money and insurance to visit a psychologist)?,M:DET,data\wi-locness\m2\B.train.gold.bea19.m2
+59,Do you want to know why is the most enjoyable?,Do you want to know why it is the most enjoyable sport?,M:PRON; M:NOUN,data\wi-locness\m2\ABC.train.gold.bea19.m2
+60,Do we know what does it mean to be a friend?,Do we know what it means to be a friend?,U:VERB:TENSE; R:VERB:SVA,data\wi-locness\m2\ABC.train.gold.bea19.m2
+61,How is the area to take care of the environment?,How does the area take care of the environment?,R:VERB; U:VERB:FORM,data\wi-locness\m2\A.train.gold.bea19.m2
+62,how things are going?,how are things going?,R:WO,data\wi-locness\m2\ABC.train.gold.bea19.m2
+63,"As one of the members of the school community, you can not miss the event, can't you?","As one of the members of the school community, you shouldn't miss the event,n't you?",R:OTHER; R:OTHER,data\wi-locness\m2\A.train.gold.bea19.m2
+64,Suddenly a plethora of concerns filled my head up: what to do after the school?,Suddenly a plethora of concerns filled my head: what to do after school?,U:ADV; U:DET,data\wi-locness\m2\ABC.train.gold.bea19.m2
+65,"So, why not television can not educate us?","So, why can't television educate us?",R:OTHER,data\wi-locness\m2\ABC.train.gold.bea19.m2
+66,Why will I recommend this to you?,Why would I recommend this to you?,R:VERB:TENSE,data\wi-locness\m2\B.dev.gold.bea19.m2
+67,Is it possible to do the meeting this week?,Is it possible to hold the meeting this week?,R:VERB,data\wi-locness\m2\B.dev.gold.bea19.m2
+68,"Tomáš Baťa had own office, but do you know what is a little bit strange?","Tomáš Baťa had his own office, but do you know what is a little bit strange?",M:DET,data\wi-locness\m2\ABC.train.gold.bea19.m2
+69,You think that your life style will improve?,You think that your lifestyle will improve?,R:ORTH,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+70,What happened with my healthy life which I want to have when I was a child?,What happened to my healthy life which I wanted to have when I was a child?,R:PREP; R:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+71,Why are they even exist?,Why does it even exist?,R:VERB:TENSE; R:PRON,data\wi-locness\m2\B.train.gold.bea19.m2
+72,Is convenient take a year off between leaving school and starting the university?,Is it convenient to take a year off between leaving school and starting the university?,M:PRON; M:VERB:FORM,data\wi-locness\m2\A.train.gold.bea19.m2
+73,what is it the best?,Which is it the best?,R:PRON,data\wi-locness\m2\A.train.gold.bea19.m2
+74,Another thing I would like to know is how much turnover / profit can I expect in the first year?,Another thing I would like to know is how much turnover / profit I can expect in the first year.,R:WO; R:PUNCT,data\wi-locness\m2\B.train.gold.bea19.m2
+75,Is convenient take a year off between leaving school and starting the university?,Is it convenient to take a year off between leaving school and starting the university?,M:PRON; M:VERB:FORM,data\wi-locness\m2\ABC.train.gold.bea19.m2
+76,"Science replaces human labor into instrument, but what about happiness?","Science replaces human labor with tools, but what about happiness?",R:PREP; R:NOUN,data\wi-locness\m2\ABC.train.gold.bea19.m2
+77,No future for the public transport?,No future for public transport?,U:DET,data\wi-locness\m2\B.train.gold.bea19.m2
+78,Why people become homeless?,Why do people become homeless?,M:VERB:TENSE,data\wi-locness\m2\C.train.gold.bea19.m2
+79,Does basketball have the fame that is deserves?,Does basketball have the fame that it deserves?,R:OTHER,data\wi-locness\m2\A.train.gold.bea19.m2
+80,Let's reflect one again: is there a future for public transport?,Let's reflect once again: is there a future for public transport?,R:OTHER,data\wi-locness\m2\C.dev.gold.bea19.m2
+81,"If you found them, could you send them to my office by post?","If you find them, could you send them to my office by post?",R:VERB:TENSE,data\wi-locness\m2\C.train.gold.bea19.m2
+82,What have you doing since you moved from here?,What have you been doing since you moved from here?,M:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+83,Have you ever think about playing football?,Have you ever thought about playing football?,R:VERB:FORM,data\wi-locness\m2\B.dev.gold.bea19.m2
+84,"We all wear clothes, do we?","We all wear clothes, don't we?",M:CONTR,data\wi-locness\m2\ABC.train.gold.bea19.m2
+85,Do you fancy for coming?,Do you fancy coming?,U:PREP,data\wi-locness\m2\A.train.gold.bea19.m2
+86,And do you have to like your clothes or someone else?,And do you have to like your clothes or someone else's?,M:NOUN:POSS,data\wi-locness\m2\ABC.train.gold.bea19.m2
+87,Just for saving time?,Just to save time?,R:PART; R:VERB:FORM,data\wi-locness\m2\ABC.train.gold.bea19.m2
+88,what the meaning of friend?,What is the meaning of friend?,R:OTHER,data\wi-locness\m2\ABC.train.gold.bea19.m2
+89,"He felt a range and a fear of disclosure. "" Why is she singing?","He felt a rage and a fear of discovery. "" Why is she singing?",R:NOUN; R:NOUN,data\wi-locness\m2\B.train.gold.bea19.m2
+90,You be able to go?,Will you be able to go?,M:VERB:TENSE,data\wi-locness\m2\ABC.train.gold.bea19.m2
+91,Is it really that the end of public transport is soon to come?,Is it really possible that the end of public transport is soon to come?,M:ADJ,data\wi-locness\m2\C.train.gold.bea19.m2
+92,What can it be?,What could it be?,R:VERB:TENSE,data\wi-locness\m2\B.train.gold.bea19.m2
+93,Are you nervous when you have to speak on public?,Are you nervous when you have to speak in public?,R:PREP,data\wi-locness\m2\B.train.gold.bea19.m2
+94,How many car for all of people in the world?,How many cars for all of the people in the world?,R:NOUN:NUM; M:DET,data\wi-locness\m2\A.train.gold.bea19.m2
+95,"But there's, at this day, prospects for a new World War?","But are there, these days, prospects for a new World War?",R:OTHER; R:OTHER,data\wi-locness\m2\ABCN.dev.gold.bea19.m2
+96,Don't you remember how you cheer me up when things couldn't get any worse?,Don't you remember how you cheered me up when things couldn't get any worse?,R:VERB:TENSE,data\wi-locness\m2\C.train.gold.bea19.m2
+97,How can I use to use it?,How can I use it?,U:VERB,data\wi-locness\m2\ABC.train.gold.bea19.m2
+98,What about talking about fair play at sport and how to become a sports star?,What about talking about fair play in sport and how to become a sports star?,R:PREP,data\wi-locness\m2\ABC.train.gold.bea19.m2
+99,"example, is there _ park or cinema nearby?","example, is there a park or cinema nearby?",R:OTHER,data\wi-locness\m2\C.train.gold.bea19.m2
+100,What about lookig for colleges which offer Wi - fi Internet connection and a proper meal at lunch?,What about looking for colleges which offer Wi - fi Internet connection and a proper meal at lunch?,R:SPELL,data\wi-locness\m2\B.train.gold.bea19.m2
